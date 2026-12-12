@@ -20,11 +20,11 @@ cd ts-practica
 npm install
 ```
 
-| Comando | Qué hace |
-| --- | --- |
-| `npm test` | Corre todos los tests una vez |
+| Comando              | Qué hace                                      |
+| -------------------- | --------------------------------------------- |
+| `npm test`           | Corre todos los tests una vez                 |
 | `npm run test:watch` | Corre los tests en modo watch mientras editás |
-| `npm run typecheck` | Chequea los tipos con `tsc` sin compilar |
+| `npm run typecheck`  | Chequea los tipos con `tsc` sin compilar      |
 
 ## Estructura
 
@@ -42,26 +42,26 @@ ts-practica/
 
 Del [track de TypeScript de Exercism](https://exercism.org/tracks/typescript). Los tests vienen de Exercism, adaptados de Jest a Vitest.
 
-| Ejercicio | Qué practiqué |
-| --- | --- |
-| Hello World | Estructura de un ejercicio y cómo corren los tests |
-| Two Fer | Parámetros opcionales y valores por defecto |
-| Resistor Color | Arrays tipados y `as const` |
-| Resistor Color Duo | Tipos derivados de un array con `typeof` |
-| Leap | Lógica booleana y tipos de retorno explícitos |
-| RNA Transcription | Tipos literales y manejo de errores ante entradas inválidas |
-| Space Age | Objetos tipados con `Record` |
+| Ejercicio          | Qué practiqué                                               |
+| ------------------ | ----------------------------------------------------------- |
+| Hello World        | Estructura de un ejercicio y cómo corren los tests          |
+| Two Fer            | Parámetros opcionales y valores por defecto                 |
+| Resistor Color     | Arrays tipados y `as const`                                 |
+| Resistor Color Duo | Tipos derivados de un array con `typeof`                    |
+| Leap               | Lógica booleana y tipos de retorno explícitos               |
+| RNA Transcription  | Tipos literales y manejo de errores ante entradas inválidas |
+| Space Age          | Objetos tipados con `Record`                                |
 
 ### Propios
 
 Ejercicios pensados para lo que después uso en automatización: modelar datos de prueba y tipar respuestas de APIs.
 
-| Ejercicio | Qué practiqué |
-| --- | --- |
-| Usuario | `interface`, propiedades opcionales y uniones de literales (`"admin" \| "cliente"`) |
-| Narrowing | Distinguir `string \| number \| null` sin usar `any` |
-| Resultado | Uniones discriminadas para tipar respuestas exitosas y con error |
-| Pedido | Objetos anidados, arrays tipados y cálculo de totales |
+| Ejercicio          | Qué practiqué                                                                            |
+| ------------------ | ---------------------------------------------------------------------------------------- |
+| Usuario            | `interface`, propiedades opcionales y uniones de literales (`"admin" \| "cliente"`)      |
+| Narrowing          | Distinguir `string \| number \| null` sin usar `any`                                     |
+| Resultado          | Uniones discriminadas para tipar respuestas exitosas y con error                         |
+| Pedido             | Objetos anidados, arrays tipados y cálculo de totales                                    |
 | Validador de email | Casos borde con tests parametrizados (`it.each`), al estilo de partición de equivalencia |
 
 ## Qué aprendí
